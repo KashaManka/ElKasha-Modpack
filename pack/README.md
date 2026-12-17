@@ -1,6 +1,6 @@
 ﻿# Подключение к DatHost • Project Zomboid 42.23.0 • 18.12.2026
 
-Передай игроку папку El_Kasha-252 целиком. Для GPT приложи этот README, Java.txt, Workshop.txt и mods/default.txt. Старые профили 222–239 и исходная коллекция Steam для проверки не подходят.
+Передай игроку папку pack целиком. Для GPT приложи этот README, Java.txt, Workshop.txt и mods/default.txt. Старые профили 222–239 и исходная коллекция Steam для проверки не подходят.
 
 ## Первый запуск на Windows
 
@@ -19,10 +19,10 @@ Delete → Graphics → Resource Packs. Включи Viewpoint - Visible Loot и
 
 Сначала проверь файлы, затем фактический запуск. Используй этот комплект и текущую конфигурацию сервера. Не ограничивай список числом 92.
 
-- Workshop.txt содержит 226 позиций сервера и последним клиентский Riverside Pose Guard. Один Workshop ID может давать несколько Mod ID.
-- mods/default.txt содержит 251 серверный Mod ID и RiversidePoseGuard. ChadOptimizer первый, FPC_Compat_42_23 последний.
+- Workshop.txt содержит 226 позиций сервера, тестовый True Cargo и клиентский Riverside Pose Guard. Один Workshop ID может давать несколько Mod ID.
+- mods/default.txt содержит 251 серверный Mod ID, PFHDTrueCargo и RiversidePoseGuard. ChadOptimizer первый, FPC_Compat_42_23 последний.
 - Java.txt содержит 28 путей из 26 Workshop-позиций относительно steamapps\workshop\content\108600. Это ориентир по успешной загрузке владельца. JAR уже входят в моды. Не скачивай отдельные JAR со сторонних сайтов и не переноси их вручную в папку игры. В Java.md есть ссылки.
-- Для проверки открой PowerShell в El_Kasha-252. Замени путь в команде на папку steamapps своей библиотеки Steam.
+- Для проверки открой PowerShell в pack. Замени путь в команде на папку steamapps своей библиотеки Steam.
 
     .\Check.ps1 -SteamApps "D:\GAMES\steamapps"
 

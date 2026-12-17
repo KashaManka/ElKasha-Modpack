@@ -253,6 +253,7 @@ mods
     mod = ViewpointProperRoofs,
     mod = ViewpointInteriors,
     mod = ViewpointWorkingTVs,
+    mod = PFHDTrueCargo,
     mod = FPC_Compat_42_23,
 }
 
