@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "launch": { "heapMiB": 6144, "initialMiB": 0, "codeCacheMiB": 512 },
+  "addons": [
+    { "mod": "Viewpoint", "title": "Viewpoint · Камера", "target": "viewpoint", "fields": [
+      ["view.verticalFov", "Угол обзора от первого лица", "60","65","70","75","78","80","85","90"],
+      ["view.thirdPersonVerticalFov", "Угол обзора от третьего лица", "50","55","60","65","70","75","80"],
+      ["camera.shake","Тряска камеры","0.0","0.25","0.5","0.75","1.0"],
+      ["camera.headMovement","Движения головы","0.0","0.25","0.5","0.75","1.0"],
+      ["view.crosshair","Прицел","true","false"],
+      ["camera.headLook","Свободный обзор","true","false"]
+    ]},
+    { "mod": "Viewpoint", "title": "Viewpoint · Графика", "target": "viewpoint", "fields": [
+      ["graphics.mode","Режим графики","Vanilla","Modern"],
+      ["graphics.frameGeneration","Генерация кадров","true","false"],
+      ["grass.density","Плотность травы","0.25","0.5","0.75","1.0"],
+      ["corpses.shadows","Тени от тел","true","false"],
+      ["lod.diskCache","Кэш детализации на диске","true","false"],
+      ["lod.interiorFurniture","Мебель на расстоянии","true","false"]
+    ]},
+    { "mod": "Viewpoint", "title": "Viewpoint · Vivid", "target": "viewpoint", "fields": [
+      ["graphics.pack","Пакет шейдеров в режиме Modern","default","vivid"],
+      ["pack.vivid.bloom","Свечение","true","false"],
+      ["pack.vivid.bounceLight","Отражённый свет","true","false"],
+      ["pack.vivid.sunShadows","Тени от солнца","true","false"],
+      ["pack.vivid.farShadows","Дальние тени","true","false"],
+      ["pack.vivid.flashlightShadow","Тень от фонаря","true","false"]
+    ]},
+    { "mod": "VPIsometricLighting", "title": "Viewpoint · Изометрия", "target": "viewpoint", "fields": [
+      ["vpiso.enabled","Эффекты VPISO","true","false"],
+      ["vpiso.lighting","Освещение","true","false"],
+      ["vpiso.shadows","Тени","true","false"],
+      ["vpiso.lightweightShadows","Облегчённые тени","true","false"],
+      ["vpiso.grass","Трава","true","false"],
+      ["vpiso.water","Вода","true","false"]
+    ]},
+    { "mod": "ZombieBuddy", "title": "ZombieBuddy", "target": "lua", "fields": [
+      ["ZombieBuddy|autoFixModOrder","Исправление порядка загрузки","true","false"],
+      ["ZombieBuddy|fixApprovalDialogCursor","Исправление курсора в окне разрешений","true","false"],
+      ["ZombieBuddy|suppressSandboxLog","Скрыть журнал параметров мира","true","false"],
+      ["ZombieBuddy|watermarkOpacity","Непрозрачность индикатора","0.0","0.2","0.4","0.6","0.8","1.0"]
+    ]},
+    { "mod": "HotscoNewBodyEX", "title": "HNB · Физика", "target": "lua", "fields": [
+      ["HNBZombieBuddyMorph|FemalePhysics","Физика женской модели","true","false"],
+      ["HNBZombieBuddyMorph|MalePhysics","Физика мужской модели","true","false"],
+      ["HNBZombieBuddyMorph|BreastPhysics","Физика груди","true","false"]
+    ]}
+  ]
+}
