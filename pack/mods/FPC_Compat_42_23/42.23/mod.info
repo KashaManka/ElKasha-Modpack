@@ -1,9 +1,9 @@
 name=FPC Compatibility Fixes for 42.23
 id=FPC_Compat_42_23
 author=FPC server configuration
-modversion=1.0.0
+modversion=1.1.0
 versionMin=42.23.0
 versionMax=42.23.99
 require=\SKITTLE_LongTermPreservation,\BicycleMod
-loadModAfter=\SKITTLE_LongTermPreservation,\BicycleMod
-description=Targeted parser fixes for the FPC 42.23 server profile. Removes three Base self-imports, corrects the imports keyword and removes an already disabled recipe comment block. Does not suppress logging or change gameplay values.
+loadModAfter=\SKITTLE_LongTermPreservation,\BicycleMod,\StarlitLibrary,\TankWater
+description=FPC 42.23 parser fixes and client inventory compatibility for Tank Water 1.4.2 and Starlit Library 2.1.7. Includes the walk action import alias and pump volume label fixes.
