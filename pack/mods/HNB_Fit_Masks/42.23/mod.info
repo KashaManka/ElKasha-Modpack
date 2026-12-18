@@ -1,0 +1,9 @@
+name=HNB Fit - Masks (XS)
+id=HNB_Fit_Masks
+author=ElKasha
+modversion=0.1.0
+versionMin=42.23.0
+versionMax=42.23.99
+require=\VanillaExpandedGasMasks,\HotscoNewBody,\HotscoNewBodyMale
+loadModAfter=\VanillaExpandedGasMasks,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS,\HotscoNewBodyEX
+description=HNB fit for VanillaExpandedGasMasks. Keep the original Workshop item enabled. Static fit, no dynamic morph registration.

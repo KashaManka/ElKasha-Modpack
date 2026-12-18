@@ -1,0 +1,9 @@
+name=HNB Fit - Archaeology (XS)
+id=HNB_Fit_Archaeology
+author=ElKasha
+modversion=0.1.0
+versionMin=42.23.0
+versionMax=42.23.99
+require=\ProjectArcheologyWardrobe,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS
+loadModAfter=\ProjectArcheologyWardrobe,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS,\HotscoNewBodyEX
+description=HNB fit for ProjectArcheologyWardrobe. Keep the original Workshop item enabled. Static fit, no dynamic morph registration.

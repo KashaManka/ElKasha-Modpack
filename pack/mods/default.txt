@@ -187,6 +187,9 @@ mods
     mod = AddSlopFacesNeckFixTombBodyTex,
     mod = TombWardrobeALT,
     mod = RealLimbs,
+    mod = VanillaExpandedGasMasks,
+    mod = ProjectArcheologyWardrobe,
+    mod = Tomb_Stockings_Easy_B42,
     mod = HotscoNewBody,
     mod = HotscoNewBodyMale,
     mod = HNBXS,
@@ -254,6 +257,9 @@ mods
     mod = ViewpointInteriors,
     mod = ViewpointWorkingTVs,
     mod = PFHDTrueCargo,
+    mod = HNB_Fit_Masks,
+    mod = HNB_Fit_Archaeology,
+    mod = HNB_Fit_Stockings,
     mod = FPC_Compat_42_23,
 }
 
