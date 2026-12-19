@@ -25,3 +25,10 @@
 3818941548\mods\ViewpointProperRoofs\42\media\java\client\ProperRoofs.jar
 3826550325\mods\ViewpointInteriors\42\media\java\client\ViewpointInteriors.jar
 3821610732\mods\ViewpointWorkingTVs\42\media\java\client\ViewpointWorkingTVs.jar
+3811256204\mods\ProjectViewpointQOL\42\media\java\client\ProjectViewpointQOL.jar
+3799877828\mods\EnhancedProximityVoiceChat\42\media\java\client\EnhancedProximityVoiceChat.jar
+3815630947\mods\ViewpointRollingHills\42\media\java\client\ViewpointRollingHills.jar
+3817555882\mods\RollingHillsPhysics\42\media\java\RollingHillsPhysics.jar
+3822754688\mods\ViewpointImmersiveWeathers\42\media\java\ViewpointImmersiveWeathers.jar
+3843942344\mods\ViewpointAtmospherics\42\media\java\ViewpointAtmospherics.jar
+3847720099\mods\AtmosphericLight\42\media\java\client\AtmosphericLight.jar

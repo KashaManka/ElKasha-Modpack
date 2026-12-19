@@ -31,3 +31,10 @@
 | ViewpointProperRoofs | ProperRoofs.jar | [3818941548](https://steamcommunity.com/sharedfiles/filedetails/?id=3818941548) |
 | ViewpointInteriors | ViewpointInteriors.jar | [3826550325](https://steamcommunity.com/sharedfiles/filedetails/?id=3826550325) |
 | ViewpointWorkingTVs | ViewpointWorkingTVs.jar | [3821610732](https://steamcommunity.com/sharedfiles/filedetails/?id=3821610732) |
+| ProjectViewpointQOL | ProjectViewpointQOL.jar | [3811256204](https://steamcommunity.com/sharedfiles/filedetails/?id=3811256204) |
+| EnhancedProximityVoiceChat | EnhancedProximityVoiceChat.jar | [3799877828](https://steamcommunity.com/sharedfiles/filedetails/?id=3799877828) |
+| ViewpointRollingHills | ViewpointRollingHills.jar | [3815630947](https://steamcommunity.com/sharedfiles/filedetails/?id=3815630947) |
+| RollingHillsPhysics | RollingHillsPhysics.jar | [3817555882](https://steamcommunity.com/sharedfiles/filedetails/?id=3817555882) |
+| ViewpointImmersiveWeathers | ViewpointImmersiveWeathers.jar | [3822754688](https://steamcommunity.com/sharedfiles/filedetails/?id=3822754688) |
+| ViewpointAtmospherics | ViewpointAtmospherics.jar | [3843942344](https://steamcommunity.com/sharedfiles/filedetails/?id=3843942344) |
+| AtmosphericLight | AtmosphericLight.jar | [3847720099](https://steamcommunity.com/sharedfiles/filedetails/?id=3847720099) |

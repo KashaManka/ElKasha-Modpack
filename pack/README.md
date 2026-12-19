@@ -1,6 +1,6 @@
 # Подключение к DatHost • Project Zomboid 42.23.0 • 19.12.2026
 
-Установите [PZ Launcher 4.2.3 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). В r9 используются Tomb’s Player Body и текстуры NUDE. Модули HNB и их подгонки отключены.
+Установите [PZ Launcher 4.2.3 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). В r10 используются Tomb’s Player Body и текстуры NUDE. Модули HNB и их подгонки отключены.
 
 ## Первый запуск на Windows
 
@@ -15,6 +15,12 @@
 
 В настройках песочницы включи доступ ко всей одежде (AllClothesUnlocked). В редакторе персонажа проверь одежду и причёску, затем вернись назад. Новый мир запускать не требуется. На сервере действует свой список стартовой одежды.
 
+## Обновление r10
+
+Выйдите из игры и обновите сборку через лаунчер. DoomChic и DoomChic512 убраны. Семь новых Java-модулей перечислены в конце Java.md. Проверьте их в ZombieBuddy при запуске и разрешайте только те, которым доверяете.
+
+В меню Viewpoint (Delete) откройте Graphics → Resource Packs. Включите pzcommunitymodelpack (V2) после специализированных пакетов крыш, перил и лута, перед Voxel Studio. Два старых модуля сообщества для V1 и компаса оставьте выключенными. Solid Walls включается в Addons, требует разрешения на модели и шейдеры. Для физики холмов на сервере выберите World → Rolling Hills → Terrain source → Rolling Hills. Атмосферным эффектам Atmospherics требуется Modern или Iris.
+
 ## Настройки Viewpoint
 
 Delete → Graphics → Resource Packs. Включи Viewpoint - Visible Loot и Viewpoint's Workstations Overhaul - 1.7.0 Fix. Visible Loot поставь выше 6336 3D models for Viewpoint. Кнопка It's on только скрывает подсказку. Для повторения протестированной конфигурации выключи контур объекта в UI → Loot menu. При закрытой игре можно проверить loot.outline=false в %USERPROFILE%\Zomboid\viewpoint-live.properties. Сохрани свои настройки разрешения и видеокарты.
@@ -23,9 +29,9 @@ Delete → Graphics → Resource Packs. Включи Viewpoint - Visible Loot и
 
 Сначала проверь файлы, затем фактический запуск. Используй этот комплект и текущую конфигурацию сервера. Не ограничивай список числом 92.
 
-- Workshop.txt содержит 244 позиции сервера, True Cargo и Riverside Pose Guard. Один Workshop ID может давать несколько Mod ID.
-- mods/default.txt содержит 267 серверных Mod ID, PFHDTrueCargo и RiversidePoseGuard. Сначала идут ZombieBuddy и ChadOptimizer, в конце — FPC_Compat_42_23.
-- Java.txt содержит 27 путей из 25 Workshop-позиций относительно steamapps\workshop\content\108600. JAR уже входят в моды. Не скачивай отдельные JAR со сторонних сайтов и не переноси их вручную в папку игры. В Java.md есть ссылки.
+- Workshop.txt содержит 251 позицию сервера, True Cargo и Riverside Pose Guard. Один Workshop ID может давать несколько Mod ID.
+- mods/default.txt содержит 273 серверных Mod ID, PFHDTrueCargo и RiversidePoseGuard. Сначала идут ZombieBuddy и ChadOptimizer, в конце — FPC_Compat_42_23.
+- Java.txt содержит 34 пути из 32 Workshop-позиций относительно steamapps\workshop\content\108600. JAR уже входят в моды. Не скачивай отдельные JAR со сторонних сайтов и не переноси их вручную в папку игры. В Java.md есть ссылки.
 - Для проверки открой PowerShell в pack. Замени путь в команде на папку steamapps своей библиотеки Steam.
 
     .\Check.ps1 -SteamApps "D:\GAMES\steamapps"
