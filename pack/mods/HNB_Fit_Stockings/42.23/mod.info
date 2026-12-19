@@ -1,9 +1,0 @@
-name=HNB Fit - Stockings (XS)
-id=HNB_Fit_Stockings
-author=ElKasha
-modversion=0.1.0
-versionMin=42.23.0
-versionMax=42.23.99
-require=\HotscoNewBody,\HotscoNewBodyMale
-loadModAfter=\Tomb_Stockings_Easy_B42,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS,\HotscoNewBodyEX,\Tomb_Stockings_Hard_B42
-description=HNB fit for Tomb_Stockings_Easy_B42. Keep the original Workshop item enabled. Static fit, no dynamic morph registration.

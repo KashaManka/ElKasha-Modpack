@@ -5,7 +5,6 @@
 3824755284\mods\EscapeFromZomboidFirearmsServer\42\media\java\EscapeFromZomboidFirearms-Server.jar
 3853794463\mods\EFZFMagazineAnimations\42\media\java\client\EFZFMagazineAnimations.jar
 3827957976\mods\RealLimbs\42\media\java\RealLimbs.jar
-3834823670\mods\HotscoNewBodyEX\42\media\java\client\HNBZombieBuddyMorph.jar
 3817413313\mods\ImmersiveDriving\42\media\java\client\ImmersiveDriving.jar
 3828168876\mods\VPWristwatch\42\media\java\client\VPWristwatch.jar
 3845984307\mods\Visceral\42\media\java\client\Visceral.jar

@@ -11,7 +11,6 @@
 | EscapeFromZomboidFirearmsServer | EscapeFromZomboidFirearms-Server.jar | [3824755284](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) |
 | EFZFMagazineAnimations | EFZFMagazineAnimations.jar | [3853794463](https://steamcommunity.com/sharedfiles/filedetails/?id=3853794463) |
 | RealLimbs | RealLimbs.jar | [3827957976](https://steamcommunity.com/sharedfiles/filedetails/?id=3827957976) |
-| HotscoNewBodyEX | HNBZombieBuddyMorph.jar | [3834823670](https://steamcommunity.com/sharedfiles/filedetails/?id=3834823670) |
 | ImmersiveDriving | ImmersiveDriving.jar | [3817413313](https://steamcommunity.com/sharedfiles/filedetails/?id=3817413313) |
 | VPWristwatch | VPWristwatch.jar | [3828168876](https://steamcommunity.com/sharedfiles/filedetails/?id=3828168876) |
 | Visceral | Visceral.jar | [3845984307](https://steamcommunity.com/sharedfiles/filedetails/?id=3845984307) |

@@ -39,11 +39,6 @@
       ["ZombieBuddy|fixApprovalDialogCursor","Исправление курсора в окне разрешений","true","false"],
       ["ZombieBuddy|suppressSandboxLog","Скрыть журнал параметров мира","true","false"],
       ["ZombieBuddy|watermarkOpacity","Непрозрачность индикатора","0.0","0.2","0.4","0.6","0.8","1.0"]
-    ]},
-    { "mod": "HotscoNewBodyEX", "title": "HNB · Физика", "target": "lua", "fields": [
-      ["HNBZombieBuddyMorph|FemalePhysics","Физика женской модели","true","false"],
-      ["HNBZombieBuddyMorph|MalePhysics","Физика мужской модели","true","false"],
-      ["HNBZombieBuddyMorph|BreastPhysics","Физика груди","true","false"]
     ]}
   ]
 }
