@@ -1,6 +1,6 @@
-# Подключение к DatHost • Project Zomboid 42.23.0 • 18.12.2026
+# Подключение к DatHost • Project Zomboid 42.23.0 • 19.12.2026
 
-Установите [PZ Launcher 4.2.0 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). Для подгонки одежды нужны оригиналы из Workshop.
+Установите [PZ Launcher 4.2.3 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). Для подгонки одежды нужны оригиналы из Workshop.
 
 ## Первый запуск на Windows
 

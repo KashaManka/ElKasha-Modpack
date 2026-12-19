@@ -4,7 +4,12 @@
 
 Вставьте ссылку в PZ Launcher и нажмите «Установить / обновить». Публичная сборка доступна без входа в GitHub. [Инструкция по игре](pack/README.md).
 
-**42.23.0-r6 требует PZ Launcher 4.2.0 или новее.** [Установщик](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). Закройте игру и выберите «Установить / обновить». Включены Vanilla Expanded Gas Masks, Project Archaeology Wardrobe (MIT, лицензия в папке патча) и Tomb Stockings Easy. 231 подписка, 259 модов. Подгонка HNB XS статическая. В сетевой игре смена блеска чулок ограничена оригиналом. Если изменился исходный файл Steam, установка остановится до обновления патча.
+**Для 42.23.0-r7 нужен PZ Launcher 4.2.3 или новее.** Сначала обновите приложение, затем установите сборку. В клиентском профиле 245 подписок и 275 модов.
+
+В r7 добавлены More Accurate Army Gear, Detailed Vanilla Models – 3D Gloves, [Random Sneakers от Misanthropy](https://steamcommunity.com/sharedfiles/filedetails/?id=3795098913), Junn Tattoo, коллекция Frockin’ и Black Division с текстурами перчаток Tomb. Варианты замены всей обуви, Federal Ranger’s, патчи Tailor’s Bench и физика ремней не подключены. Для 594 моделей лаунчер собирает поправки из локальных оригиналов Steam. Подгонка для женского HNB XS и мужского HNB рассчитана по статичной позе. Сочетания слоёв и анимации требуют примерки. В сетевой игре оставьте включённым исправление порядка ZombieBuddy.
+
+### Предыдущая версия 42.23.0-r6
+ [Установщик](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). Закройте игру и выберите «Установить / обновить». Включены Vanilla Expanded Gas Masks, Project Archaeology Wardrobe (MIT, лицензия в папке патча) и Tomb Stockings Easy. 231 подписка, 259 модов. Подгонка HNB XS статическая. В сетевой игре смена блеска чулок ограничена оригиналом. Если изменился исходный файл Steam, установка остановится до обновления патча.
 
 Для следующей версии отредактируйте pack, выполните ./build.ps1 -Version 42.23.0-r7 и отправьте pack, manifest.txt и новый ZIP из updates одним коммитом в main. Передавайте реквизиты подключения только лично.
 

@@ -1,0 +1,9 @@
+name=HNB Fit - Wardrobe XS
+id=HNB_Fit_WardrobeXS
+author=ElKasha
+modversion=0.1.0
+versionMin=42.23.0
+versionMax=42.23.99
+require=\AARMY,\DetailedModelsGloves,\RandomSneakers,\JunnTattoo,\GanydeBielovzki's Frockin Splendor!,\GanydeBielovzki's Frockin Splendor! Vol.2,\GanydeBielovzki's Frockin Splendor! Vol.3,\GanydeBielovzki's Frockin Splendor! Vol.4,\GanydeBielovzki's Frockin Splendor! Vol.5,\GanydeBielovzki's Frockin Splendor! Vol.6,\GanydeBielovzki's Frockin Shirts n Ties,\GanydeBielovzki's Frockin Wiseguys,\GanydeBielovzki's Frockin Stompers!,\BlackDivisionGear,\BlackDivisionGearTomb,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS
+loadModAfter=\AARMY,\DetailedModelsGloves,\RandomSneakers,\JunnTattoo,\GanydeBielovzki's Frockin Splendor!,\GanydeBielovzki's Frockin Splendor! Vol.2,\GanydeBielovzki's Frockin Splendor! Vol.3,\GanydeBielovzki's Frockin Splendor! Vol.4,\GanydeBielovzki's Frockin Splendor! Vol.5,\GanydeBielovzki's Frockin Splendor! Vol.6,\GanydeBielovzki's Frockin Shirts n Ties,\GanydeBielovzki's Frockin Wiseguys,\GanydeBielovzki's Frockin Stompers!,\BlackDivisionGear,\BlackDivisionGearTomb,\HotscoNewBody,\HotscoNewBodyMale,\HNBXS,\HotscoNewBodyEX
+description=Static refit for HNB XS and male. Requires the original mods, including Random Sneakers by Misanthropy (Workshop 3795098913), Frockin by GanydeBielovzki, Black Division Combat Gear, 3D Gloves and More Accurate Army Gear. No test menu.
