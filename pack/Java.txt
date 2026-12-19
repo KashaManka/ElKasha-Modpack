@@ -32,3 +32,4 @@
 3822754688\mods\ViewpointImmersiveWeathers\42\media\java\ViewpointImmersiveWeathers.jar
 3843942344\mods\ViewpointAtmospherics\42\media\java\ViewpointAtmospherics.jar
 3847720099\mods\AtmosphericLight\42\media\java\client\AtmosphericLight.jar
+3813723091\mods\ViewpointFences\42\media\java\client\ViewpointFences.jar

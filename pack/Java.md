@@ -38,3 +38,4 @@
 | ViewpointImmersiveWeathers | ViewpointImmersiveWeathers.jar | [3822754688](https://steamcommunity.com/sharedfiles/filedetails/?id=3822754688) |
 | ViewpointAtmospherics | ViewpointAtmospherics.jar | [3843942344](https://steamcommunity.com/sharedfiles/filedetails/?id=3843942344) |
 | AtmosphericLight | AtmosphericLight.jar | [3847720099](https://steamcommunity.com/sharedfiles/filedetails/?id=3847720099) |
+| ViewpointFences | ViewpointFences.jar | [3813723091](https://steamcommunity.com/sharedfiles/filedetails/?id=3813723091) |

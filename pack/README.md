@@ -1,6 +1,6 @@
 # Подключение к DatHost • Project Zomboid 42.23.0 • 19.12.2026
 
-Установите [PZ Launcher 4.2.3 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). В r10 используются Tomb’s Player Body и текстуры NUDE. Модули HNB и их подгонки отключены.
+Установите [PZ Launcher 4.2.3 или новее](https://github.com/KashaManka/PZLauncherformodpacks/raw/main/dist/PZLauncherSetup.exe). В r11 используются Tomb’s Player Body и текстуры NUDE. Модули HNB и их подгонки отключены.
 
 ## Первый запуск на Windows
 
@@ -15,11 +15,19 @@
 
 В настройках песочницы включи доступ ко всей одежде (AllClothesUnlocked). В редакторе персонажа проверь одежду и причёску, затем вернись назад. Новый мир запускать не требуется. На сервере действует свой список стартовой одежды.
 
+## Обновление r11
+
+Из сборки убран Here Goes the Sun. Добавлен [Viewpoint 3D Fences and Gates](https://steamcommunity.com/sharedfiles/filedetails/?id=3813723091) 0.3.8 (бета). Для проверки моделей в игре нажмите F8. Оставьте Solid Walls выключенным на время проверки.
+
+Закройте игру и нажмите «Установить / обновить». Проверьте новый модуль ViewpointFences.jar в ZombieBuddy. Подтверждайте его только при доверии автору. После изменения разрешений полностью перезапустите игру.
+
+В Viewpoint проверьте очередь пакетов. Если ViewpointFences показан отдельно, поместите его выше общих пакетов. У Proper Roofs, Railings 3D и Visible Loot должен быть приоритет над Community Model Pack и Voxel Studio. В World → Roofs отключите Vanilla roofs (no model pack's). При разрывах ската наведите прицел на проблемный дом и нажмите Ctrl + обратная косая черта для получения координат в Proper Roofs. На сервере не используйте удаление деталей для диагностики.
+
 ## Обновление r10
 
 Выйдите из игры и обновите сборку через лаунчер. DoomChic и DoomChic512 убраны. Семь новых Java-модулей перечислены в конце Java.md. Проверьте их в ZombieBuddy при запуске и разрешайте только те, которым доверяете.
 
-В меню Viewpoint (Delete) откройте Graphics → Resource Packs. Включите pzcommunitymodelpack (V2) после специализированных пакетов крыш, перил и лута, перед Voxel Studio. Два старых модуля сообщества для V1 и компаса оставьте выключенными. Solid Walls включается в Addons, требует разрешения на модели и шейдеры. Для физики холмов на сервере выберите World → Rolling Hills → Terrain source → Rolling Hills. Атмосферным эффектам Atmospherics требуется Modern или Iris.
+В меню Viewpoint (Delete) откройте Graphics → Resource Packs. Включите pzcommunitymodelpack (V2) после специализированных пакетов крыш, перил и лута, перед Voxel Studio. Два старых модуля сообщества для V1 и компаса оставьте выключенными. Для физики холмов на сервере выберите World → Rolling Hills → Terrain source → Rolling Hills. Атмосферным эффектам Atmospherics требуется Modern или Iris.
 
 ## Настройки Viewpoint
 
@@ -31,7 +39,7 @@ Delete → Graphics → Resource Packs. Включи Viewpoint - Visible Loot и
 
 - Workshop.txt содержит 251 позицию сервера, True Cargo и Riverside Pose Guard. Один Workshop ID может давать несколько Mod ID.
 - mods/default.txt содержит 273 серверных Mod ID, PFHDTrueCargo и RiversidePoseGuard. Сначала идут ZombieBuddy и ChadOptimizer, в конце — FPC_Compat_42_23.
-- Java.txt содержит 34 пути из 32 Workshop-позиций относительно steamapps\workshop\content\108600. JAR уже входят в моды. Не скачивай отдельные JAR со сторонних сайтов и не переноси их вручную в папку игры. В Java.md есть ссылки.
+- Java.txt содержит 35 путей из 33 Workshop-позиций относительно steamapps\workshop\content\108600. JAR уже входят в моды. Не скачивай отдельные JAR со сторонних сайтов и не переноси их вручную в папку игры. В Java.md есть ссылки.
 - Для проверки открой PowerShell в pack. Замени путь в команде на папку steamapps своей библиотеки Steam.
 
     .\Check.ps1 -SteamApps "D:\GAMES\steamapps"
